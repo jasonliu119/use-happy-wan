@@ -1,7 +1,14 @@
 {
   "name": "@usewan/mcp",
-  "version": "0.1.0",
-  "description": "UseWan video generation MCP server",
+  "version": "0.1.1",
+  "description": "UseWan AI video generation MCP server. Home: https://usewan.com | MCP docs: https://usewan.com/mcp",
+  "homepage": "https://usewan.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jasonliu119/use-happy-wan.git",
+    "directory": "mcp"
+  },
+  "keywords": ["mcp", "video-generation", "happywan", "usewan"],
   "type": "module",
   "bin": {
     "usewan-mcp": "index.mjs"

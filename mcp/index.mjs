@@ -32,7 +32,7 @@ async function call(path, body) {
   }
 }
 
-const server = new McpServer({ name: 'usewan-video', version: '0.1.0' });
+const server = new McpServer({ name: 'usewan-video', version: '0.1.1' });
 server.registerTool('generate_video', {
   description: 'Start a video using account credits. One video may be in progress per account.',
   inputSchema: fromJsonSchema({ type: 'object', additionalProperties: false, required: ['prompt'], properties: {
