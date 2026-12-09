@@ -31,14 +31,14 @@ npm install
 USEWAN_API_KEY=your_key node index.mjs
 ```
 
-For Claude Desktop (`claude_desktop_config.json`) or Cursor (`.cursor/mcp.json`), configure an absolute path to the checked-out server:
+For Claude Desktop (`claude_desktop_config.json`) or Cursor (`.cursor/mcp.json`), use the published npm package:
 
 ```json
 {
   "mcpServers": {
     "usewan": {
-      "command": "node",
-      "args": ["/absolute/path/to/usewan-public/mcp/index.mjs"],
+      "command": "npx",
+      "args": ["-y", "@usewan/mcp"],
       "env": { "USEWAN_API_KEY": "YOUR_KEY" }
     }
   }

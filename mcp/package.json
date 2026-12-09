@@ -3,9 +3,18 @@
   "version": "0.1.0",
   "description": "UseWan video generation MCP server",
   "type": "module",
-  "bin": { "usewan-mcp": "./index.mjs" },
-  "files": ["index.mjs", "README.md"],
-  "engines": { "node": ">=20" },
-  "dependencies": { "@modelcontextprotocol/server": "^2.4.0" },
+  "bin": {
+    "usewan-mcp": "index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0"
+  },
   "license": "MIT"
 }
