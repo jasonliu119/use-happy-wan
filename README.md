@@ -4,7 +4,24 @@ UseWan provides a video generation API and an MCP server for Claude Desktop, Cur
 
 UseWan is an independent third-party platform and is not affiliated with Alibaba.
 
-## MCP server
+## Remote MCP endpoint
+
+Use `https://usewan.com/api/mcp` with a Streamable HTTP MCP client that supports a custom `Authorization: Bearer YOUR_KEY` header. For example:
+
+```json
+{
+  "mcpServers": {
+    "usewan": {
+      "url": "https://usewan.com/api/mcp",
+      "headers": { "Authorization": "Bearer YOUR_KEY" }
+    }
+  }
+}
+```
+
+The endpoint validates the key on each request. Some clients require OAuth or only accept a URL without custom headers; those clients cannot connect with this Bearer-key setup.
+
+## Local stdio MCP server
 
 Requires Node.js 20 or later. To run directly from this checkout:
 
