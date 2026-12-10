@@ -47,6 +47,15 @@ For Claude Desktop (`claude_desktop_config.json`) or Cursor (`.cursor/mcp.json`)
 
 The server exposes `generate_video`, `get_video_status`, and `get_credits`. See the [API reference](docs/video-api.md) and [agent skill](skills/usewan-video/SKILL.md). Never commit a real API key.
 
+## Credits, permissions, and privacy
+
+- `generate_video` is a chargeable operation: it consumes account credits, including eligible daily free credits. Failed generations return the charged credits. There is no separate MCP or API call fee. See [current rates and limits](https://usewan.com/mcp).
+- Eligible users can claim up to 60 free credits per UTC day, expiring at the next 00:00 UTC without rollover. Email verification and eligibility checks apply, and the daily pool can run out. See the [free credits page](https://usewan.com/happywan-free) for current conditions. At the documented 480p rate, 60 credits cover one 3-second generation without a reference video.
+- The current published npm `latest` version is `@usewan/mcp@0.1.1`. Node.js 20 or later is required.
+- A UseWan user API key authenticates requests as its account. The available MCP tools create video jobs, query their status, and read the account credit balance; no per-tool scopes are documented. Protect the key as an account credential. Delete it under [Settings → API Keys](https://usewan.com/settings/apikeys) to revoke it immediately; the key is shown only once when created.
+- The [privacy policy](https://usewan.com/privacy-policy) states that prompts, uploaded images, and generated videos are processed, and that prompts and uploaded images are shared with relevant service providers to process requests. It does not specify fixed retention periods for these categories or provider copies; contact support@usewan.com for retention and deletion questions. Do not assume a fixed deletion schedule.
+- The npm package metadata declares MIT. This repository does not currently contain a root LICENSE file, so repository-wide licensing and any rights beyond the package metadata have not been separately specified.
+
 ## REST example
 
 ```sh
